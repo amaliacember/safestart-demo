@@ -20,7 +20,7 @@
 
         <p class="mt-6 max-w-prose border-l-4 border-amber bg-amber-wash px-4 py-3">{{ __('demo.intro.privacy') }}</p>
 
-        <form wire:submit="start" class="mt-10 border-t-2 border-ink pt-8" novalidate>
+        <form wire:submit="start" class="mt-10 border-t border-edge pt-8" novalidate>
             <label for="session-code" class="field-label">{{ __('demo.intro.code_label') }}</label>
             <span id="session-code-hint" class="field-hint">{{ __('demo.intro.code_hint') }}</span>
             <input

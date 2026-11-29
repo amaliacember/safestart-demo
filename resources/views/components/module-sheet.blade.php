@@ -20,16 +20,16 @@
     <main class="min-w-0">
         @if ($tab !== null)
             <div class="flex">
-                <p class="rounded-t-[var(--radius-sheet)] border-2 border-b-0 border-ink bg-sheet px-4 pb-1.5 pt-2 font-serif text-[0.9375rem] text-ink">
+                <p class="relative -mb-px rounded-t-[var(--radius-sheet)] border border-b-0 border-edge bg-sheet px-4 py-2 font-serif text-small text-ink">
                     {{ $tab }}
                     @if ($tabNote)
-                        <span class="ml-2 font-sans font-bold tabular-nums">{{ $tabNote }}</span>
+                        <span class="ml-2 font-sans tabular-nums">{{ $tabNote }}</span>
                     @endif
                 </p>
             </div>
         @endif
         <div @class([
-            'rounded-[var(--radius-sheet)] border-2 border-ink bg-sheet px-5 py-7 sm:px-8 sm:py-9',
+            'rounded-[var(--radius-sheet)] border border-edge bg-sheet px-5 py-7 sm:px-8 sm:py-9',
             'rounded-tl-none' => $tab !== null,
         ])>
             {{ $slot }}
