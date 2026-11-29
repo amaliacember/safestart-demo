@@ -38,7 +38,7 @@
                     class="peer sr-only"
                     @error($field) aria-invalid="true" @enderror
                 >
-                <span class="flex min-h-12 cursor-pointer items-center justify-center border-2 border-edge bg-sheet px-2 text-center font-bold leading-tight text-ink
+                <span class="flex min-h-12 cursor-pointer items-center justify-center border-2 border-edge bg-sheet px-2 text-center leading-tight text-ink
                              peer-checked:border-pine peer-checked:bg-pine-wash peer-checked:text-pine
                              peer-focus-visible:outline-3 peer-focus-visible:outline-offset-3 peer-focus-visible:outline-pine
                              group-hover:border-pine rounded-[var(--radius-control)]">

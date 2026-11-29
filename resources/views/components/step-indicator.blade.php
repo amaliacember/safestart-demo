@@ -15,7 +15,7 @@
 @endphp
 
 <nav aria-label="{{ $label }}">
-    <p class="font-bold text-ink">
+    <p class="text-ink">
         {{ $heading }}
         @if ($current !== false)
             @php($stepText = __('demo.progress.step', ['n' => $current + 1, 'total' => count($steps)]))
@@ -67,7 +67,7 @@
                     <span>
                         <span @class(['line-through decoration-edge' => $step['state'] === 'skipped'])>{{ $step['label'] }}</span>
                         @if ($step['state'] === 'skipped')
-                            <span class="block text-[0.875rem] italic">{{ __('demo.progress.not_needed') }}</span>
+                            <span class="block text-note">{{ __('demo.progress.not_needed') }}</span>
                         @elseif ($step['state'] === 'done')
                             <span class="sr-only">({{ __('demo.progress.done') }})</span>
                         @endif

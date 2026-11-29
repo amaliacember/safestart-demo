@@ -41,14 +41,14 @@
                     <h2 class="text-[1.375rem] sm:text-[1.5rem]">{{ ResultsText::moduleTitle($key) }}</h2>
 
                     {{-- Phones: one block per task, so no column is cut off. --}}
-                    <div class="mt-4 rounded-[var(--radius-sheet)] border-2 border-ink bg-sheet sm:hidden">
+                    <div class="mt-4 rounded-[var(--radius-sheet)] border border-edge bg-sheet sm:hidden">
                         <ul class="divide-y divide-line">
                             @foreach ($summary['tasks'] as $task)
                                 <li class="px-4 py-4">
                                     <div class="flex items-baseline justify-between gap-3">
                                         <span class="font-serif text-[1.125rem] font-semibold">{{ $class::taskLabel($task['task']) }}</span>
                                         @if (! $task['finished'])
-                                            <span class="italic text-ink-soft">{{ $term('unfinished') }}</span>
+                                            <span class="text-ink-soft">{{ $term('unfinished') }}</span>
                                         @elseif ($task['outcome'] !== null)
                                             <span class="font-bold {{ $toneClass($tones[$task['outcome']] ?? null) }}">{{ __($key.'.outcomes.'.$task['outcome']) }}</span>
                                         @endif
@@ -81,10 +81,10 @@
                     </div>
 
                     {{-- Wider screens: a table. --}}
-                    <div class="mt-4 hidden rounded-[var(--radius-sheet)] border-2 border-ink bg-sheet sm:block">
+                    <div class="mt-4 hidden rounded-[var(--radius-sheet)] border border-edge bg-sheet sm:block">
                         <table class="w-full text-left tabular-nums">
                             <caption class="sr-only">{{ ResultsText::moduleTitle($key) }}</caption>
-                            <thead class="border-b-2 border-ink">
+                            <thead class="border-b border-edge">
                                 <tr>
                                     <th scope="col" class="px-4 py-3">{{ $term('col_task') }}</th>
                                     <th scope="col" class="px-4 py-3 text-right">{{ $term('col_time') }}</th>
@@ -111,12 +111,12 @@
                                             </td>
                                             <td class="px-4 py-3 text-right">{{ $task['back_clicks'] }}</td>
                                         @else
-                                            <td colspan="{{ $waits ? 4 : 3 }}" class="px-4 py-3 italic text-ink-soft">{{ $term('unfinished') }}</td>
+                                            <td colspan="{{ $waits ? 4 : 3 }}" class="px-4 py-3 text-ink-soft">{{ $term('unfinished') }}</td>
                                         @endif
                                     </tr>
                                 @endforeach
                             </tbody>
-                            <tfoot class="border-t-2 border-ink font-bold">
+                            <tfoot class="border-t border-edge font-bold">
                                 <tr>
                                     <th scope="row" class="px-4 py-3">{{ $term('total') }}</th>
                                     <td class="px-4 py-3 text-right">{{ $fmt($summary['total_time_ms']) }}</td>
@@ -142,7 +142,7 @@
                 x-data="copyResults"
                 data-copied="{{ __('demo.results.copied') }}"
                 data-failed="{{ __('demo.results.copy_failed') }}"
-                class="mt-10 border-t-2 border-ink pt-8"
+                class="mt-10 border-t border-edge pt-8"
             >
                 <label for="results-text" class="field-label">{{ __('demo.results.text_label') }}</label>
                 <textarea

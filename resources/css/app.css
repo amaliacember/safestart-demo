@@ -36,18 +36,23 @@
     --font-sans: 'Atkinson Hyperlegible', ui-sans-serif, system-ui, sans-serif;
     --font-serif: 'Source Serif 4', ui-serif, Georgia, serif;
 
+    --text-small: 0.9375rem;     /* 15px: hints, banner, file tab */
+    --text-note: 0.875rem;       /* 14px: quiet notes like "not needed" */
+
     --radius-control: 4px;
     --radius-sheet: 6px;
 }
 
 @layer base {
     html {
-        font-size: 106.25%; /* 17px body: comfortable on phones and laptops */
         -webkit-text-size-adjust: 100%;
     }
 
+    /* 17px body text on the body, not the root, so 1rem stays 16px and
+       Tailwind spacing lands on a 4px grid. */
     body {
         @apply bg-paper text-ink font-sans leading-relaxed antialiased;
+        font-size: 1.0625rem;
     }
 
     h1, h2, h3 {
@@ -124,7 +129,7 @@
     }
 
     .field-hint {
-        @apply mt-1 block text-[0.9375rem] text-ink-soft;
+        @apply mt-1 block text-small text-ink-soft;
     }
 
     .field-input {
