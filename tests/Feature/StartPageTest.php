@@ -33,7 +33,7 @@ it('shows a coming soon page for a module that is not merged yet', function (str
         ->assertOk()
         ->assertSee('Deze module komt binnenkort')
         ->assertSee(__("demo.modules.{$key}.title"));
-})->with(['handover', 'vault', 'organisation', 'donor']);
+})->with(['handover', 'organisation', 'donor']);
 
 it('switches language through the session', function () {
     Livewire::test(StartPage::class)->call('switchLocale', 'en')->assertRedirect('/');

@@ -141,6 +141,18 @@ it('keeps the timing of a finished task when going back', function () {
         ->and(vaultTask('note')['back_clicks'])->toBe(1);
 });
 
+it('clears the note errors when the browser sends all notes at once', function () {
+    // Livewire sends the whole array instead of "notes.m2" once the array
+    // changes shape, and then calls updatedNotes() without a key.
+    startedVault()
+        ->set('saved', ['m1', 'm2'])->call('toNotes')
+        ->call('toPackage')->assertHasErrors(['notes.m1', 'notes.m2'])
+        ->set('notes', ['m1' => 'location', 'm2' => 'pressure'])
+        ->assertHasNoErrors()
+        ->call('toPackage')
+        ->assertSet('screen', 'package');
+});
+
 it('rejects a message that is not in the config', function () {
     startedVault()
         ->set('saved', ['m9'])->call('toNotes')

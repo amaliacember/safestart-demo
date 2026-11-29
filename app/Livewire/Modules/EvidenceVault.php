@@ -180,10 +180,18 @@ class EvidenceVault extends Module
         $this->resetErrorBag('saved');
     }
 
-    /** Clears a message's "choose a note" error as soon as a note is picked. */
-    public function updatedNotes(mixed $value, string $id): void
+    /**
+     * Clears a message's "choose a note" error as soon as a note is picked.
+     * Livewire sends either one note ($id is "m2") or, when the array
+     * changes shape, the whole array ($id is null).
+     */
+    public function updatedNotes(mixed $value, ?string $id = null): void
     {
-        $this->resetErrorBag("notes.{$id}");
+        $picked = $id !== null ? [$id] : array_keys(array_filter((array) $value));
+
+        foreach ($picked as $pickedId) {
+            $this->resetErrorBag("notes.{$pickedId}");
+        }
     }
 
     /** Back is counted against the task that is running. */
