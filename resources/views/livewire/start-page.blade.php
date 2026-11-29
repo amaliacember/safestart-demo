@@ -11,7 +11,7 @@
 
         {{-- The modules as the index of a file: number, title, one line. --}}
         <nav aria-label="{{ __('demo.start.modules_label') }}" class="mt-10">
-            <ol class="divide-y divide-line rounded-[var(--radius-sheet)] border-2 border-ink bg-sheet">
+            <ol class="divide-y divide-line rounded-[var(--radius-sheet)] border border-edge bg-sheet">
                 @foreach ($modules as $module)
                     <li class="flex gap-4 px-4 py-4 sm:px-6">
                         <span class="w-6 shrink-0 font-serif text-[1.25rem] text-ink-soft tabular-nums" aria-hidden="true">{{ $module['number'] }}</span>

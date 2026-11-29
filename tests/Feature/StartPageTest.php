@@ -19,21 +19,36 @@ it('lists the five modules with the banner', function () {
         ->assertDontSee('Sjabloonmodule');
 });
 
+// Which modules are merged changes with every pull request, so these tests
+// ask Modules instead of naming them.
+function unmergedModules(): array
+{
+    return array_keys(array_filter(Modules::listed(), fn ($module) => ! $module['available']));
+}
+
 it('links modules that exist and marks the others as coming soon', function () {
-    $this->get('/')
-        ->assertSee('href="'.route('module.caseworker').'"', escape: false)
-        ->assertDontSee('href="'.route('module.handover').'"', escape: false)
-        ->assertSee('Binnenkort');
+    $response = $this->get('/');
+
+    foreach (Modules::listed() as $key => $module) {
+        $link = 'href="'.route("module.{$key}").'"';
+        $module['available']
+            ? $response->assertSee($link, escape: false)
+            : $response->assertDontSee($link, escape: false)->assertSee('Binnenkort');
+    }
 });
 
-it('shows a coming soon page for a module that is not merged yet', function (string $key) {
-    expect(Modules::all()[$key]['available'])->toBeFalse();
+it('shows a coming soon page for every module that is not merged yet', function () {
+    if (unmergedModules() === []) {
+        $this->markTestSkipped('Every module is merged.');
+    }
 
-    $this->get("/m/{$key}")
-        ->assertOk()
-        ->assertSee('Deze module komt binnenkort')
-        ->assertSee(__("demo.modules.{$key}.title"));
-})->with(['handover', 'vault', 'organisation', 'donor']);
+    foreach (unmergedModules() as $key) {
+        $this->get("/m/{$key}")
+            ->assertOk()
+            ->assertSee('Deze module komt binnenkort')
+            ->assertSee(__("demo.modules.{$key}.title"));
+    }
+});
 
 it('switches language through the session', function () {
     Livewire::test(StartPage::class)->call('switchLocale', 'en')->assertRedirect('/');

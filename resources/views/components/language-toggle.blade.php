@@ -4,7 +4,7 @@
     the session, never in the URL.
 --}}
 <div class="flex justify-end">
-    <div role="group" aria-label="{{ __('demo.language_label') }}" class="flex rounded-[var(--radius-control)] border-2 border-ink">
+    <div role="group" aria-label="{{ __('demo.language_label') }}" class="flex rounded-[var(--radius-control)] border border-edge">
         @foreach (config('safestart.demo.locales') as $locale)
             <button
                 type="button"
@@ -12,7 +12,7 @@
                 lang="{{ $locale }}"
                 aria-pressed="{{ app()->getLocale() === $locale ? 'true' : 'false' }}"
                 @class([
-                    'min-h-11 min-w-11 px-3 font-bold uppercase',
+                    'min-h-11 min-w-11 px-3 uppercase',
                     'bg-ink text-sheet' => app()->getLocale() === $locale,
                     'text-ink hover:bg-pine-wash' => app()->getLocale() !== $locale,
                 ])

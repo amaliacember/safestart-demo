@@ -89,7 +89,8 @@ it('wipes everything on Close', function () {
 
 it('skips a module in the log that does not exist in this copy of the code', function () {
     $log = SessionLog::begin('C9', 'nl', 0);
-    $log->startTask('handover', 'move', 0);
+    // A key no module has, so this stays true whichever modules are merged.
+    $log->startTask('retired', 'move', 0);
     session(['safestart.log' => $log->toArray()]);
 
     Livewire::test(Results::class)->assertSee('Nog geen resultaten');
