@@ -1,8 +1,8 @@
 # SessionLog
 
-> God node · 47 connections · `app/Support/SessionLog.php`
+> God node · 46 connections · `app/Support/SessionLog.php`
 
-**Community:** [Session Log and Its Tests](Session_Log_and_Its_Tests.md)
+**Community:** [Module Base Class and Registry](Module_Base_Class_and_Registry.md)
 
 ## Connections by Relation
 
@@ -17,7 +17,6 @@
 ### imports
 - SessionLogTest.php `EXTRACTED`
 - Module.php `EXTRACTED`
-- ResultsTest.php `EXTRACTED`
 - Results.php `EXTRACTED`
 - ResultsDownloadController.php `EXTRACTED`
 
@@ -30,13 +29,13 @@
 - .moduleSummary() `EXTRACTED`
 - .waitStarted() `EXTRACTED`
 - .waitEnded() `EXTRACTED`
-- .begin() `EXTRACTED`
 - .setOutcome() `EXTRACTED`
 - .hasStarted() `EXTRACTED`
 - .closeWait() `EXTRACTED`
 - .enterScreen() `EXTRACTED`
 - .record() `EXTRACTED`
 - .taskSummary() `EXTRACTED`
+- .begin() `EXTRACTED`
 - .toArray() `EXTRACTED`
 - .sessionCode() `EXTRACTED`
 - .modules() `EXTRACTED`
@@ -45,7 +44,7 @@
 - *…and 5 more `method` connection(s) not listed (lowest-degree first to go)*
 
 ### references
-- [playThreeTasks()](playThreeTasks.md) `EXTRACTED`
+- playThreeTasks() `EXTRACTED`
 - .log() `EXTRACTED`
 - taskRow() `EXTRACTED`
 - .results() `EXTRACTED`

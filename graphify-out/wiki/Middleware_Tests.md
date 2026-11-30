@@ -34,9 +34,9 @@
 ## Relationships
 
 - [App Service Provider and Rate Limit](App_Service_Provider_and_Rate_Limit.md) (2 shared connections)
-- [Security Headers and Locale Middleware](Security_Headers_and_Locale_Middleware.md) (1 shared connections)
-- [Results Text and Start Page](Results_Text_and_Start_Page.md) (1 shared connections)
-- [Demo Preflight Command](Demo_Preflight_Command.md) (1 shared connections)
+- [Module Render Closures](Module_Render_Closures.md) (1 shared connections)
+- [Start Page Component](Start_Page_Component.md) (1 shared connections)
+- [Demo Preflight and Security Settings](Demo_Preflight_and_Security_Settings.md) (1 shared connections)
 
 ## Source Files
 

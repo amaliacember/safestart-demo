@@ -23,7 +23,7 @@
 
 - [Triage Unit Tests](Triage_Unit_Tests.md) (2 shared connections)
 - [Caseworker Config Test Helpers](Caseworker_Config_Test_Helpers.md) (2 shared connections)
-- [Results Text and Start Page](Results_Text_and_Start_Page.md) (1 shared connections)
+- [Module Render Closures](Module_Render_Closures.md) (1 shared connections)
 - [Module Base and Caseworker Flow](Module_Base_and_Caseworker_Flow.md) (1 shared connections)
 - [Caseworker Triage Logic](Caseworker_Triage_Logic.md) (1 shared connections)
 

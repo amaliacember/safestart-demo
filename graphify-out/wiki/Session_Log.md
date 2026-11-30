@@ -1,10 +1,10 @@
-# Session Log Wait Timing
+# Session Log
 
 > 11 nodes · cohesion 0.24
 
 ## Key Concepts
 
-- **SessionLog.php** (14 connections) — `app/Support/SessionLog.php`
+- **SessionLog.php** (15 connections) — `app/Support/SessionLog.php`
 - **.closeWait()** (5 connections) — `app/Support/SessionLog.php`
 - **{closure#1}()** (2 connections) — `app/Support/SessionLog.php`
 - **{closure#3}()** (2 connections) — `app/Support/SessionLog.php`
@@ -18,9 +18,11 @@
 
 ## Relationships
 
-- [Session Log and Its Tests](Session_Log_and_Its_Tests.md) (3 shared connections)
-- [Results Text and Start Page](Results_Text_and_Start_Page.md) (2 shared connections)
-- [Hard Rules and Privacy](Hard_Rules_and_Privacy.md) (1 shared connections)
+- [Module Base Class and Registry](Module_Base_Class_and_Registry.md) (3 shared connections)
+- [Results Feature Tests](Results_Feature_Tests.md) (1 shared connections)
+- [Module 1 Caseworker (H1) and Shared Files](Module_1_Caseworker_H1_and_Shared_Files.md) (1 shared connections)
+- [Results Component](Results_Component.md) (1 shared connections)
+- [Results Text and Privacy Rules](Results_Text_and_Privacy_Rules.md) (1 shared connections)
 
 ## Source Files
 
@@ -28,7 +30,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 19 (100%)
+- EXTRACTED: 20 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

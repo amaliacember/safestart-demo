@@ -1,6 +1,6 @@
 # Caseworker Check Tests
 
-> 46 nodes · cohesion 0.10
+> 45 nodes · cohesion 0.10
 
 ## Key Concepts
 
@@ -29,12 +29,14 @@
 - **{closure#20}()** (2 connections) — `tests/Feature/Modules/CaseworkerCheckTest.php`
 - **{closure#23}()** (2 connections) — `tests/Feature/Modules/CaseworkerCheckTest.php`
 - **{closure#30}()** (2 connections) — `tests/Feature/Modules/CaseworkerCheckTest.php`
-- *... and 21 more nodes in this community*
+- *... and 20 more nodes in this community*
 
 ## Relationships
 
-- [Results Text and Start Page](Results_Text_and_Start_Page.md) (2 shared connections)
 - [Module Base and Caseworker Flow](Module_Base_and_Caseworker_Flow.md) (1 shared connections)
+- [Results Component](Results_Component.md) (1 shared connections)
+- [Evidence Vault and Hashing](Evidence_Vault_and_Hashing.md) (1 shared connections)
+- [Organisation Side Tests](Organisation_Side_Tests.md) (1 shared connections)
 
 ## Source Files
 

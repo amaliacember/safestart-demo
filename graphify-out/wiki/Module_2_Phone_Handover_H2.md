@@ -11,7 +11,7 @@
 
 ## Relationships
 
-- [Project Docs and Module Contract](Project_Docs_and_Module_Contract.md) (1 shared connections)
+- [Contributing Guide and Hypotheses](Contributing_Guide_and_Hypotheses.md) (1 shared connections)
 
 ## Source Files
 

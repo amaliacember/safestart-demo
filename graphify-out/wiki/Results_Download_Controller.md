@@ -11,8 +11,8 @@
 
 ## Relationships
 
-- [Session Log and Its Tests](Session_Log_and_Its_Tests.md) (3 shared connections)
-- [Results Text and Start Page](Results_Text_and_Start_Page.md) (2 shared connections)
+- [Module Base Class and Registry](Module_Base_Class_and_Registry.md) (3 shared connections)
+- [Start Page Component](Start_Page_Component.md) (2 shared connections)
 - [App Service Provider and Rate Limit](App_Service_Provider_and_Rate_Limit.md) (2 shared connections)
 
 ## Source Files

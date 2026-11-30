@@ -1,6 +1,6 @@
 # Security Headers and Locale Middleware
 
-> 9 nodes · cohesion 0.36
+> 8 nodes · cohesion 0.43
 
 ## Key Concepts
 
@@ -12,16 +12,13 @@
 - **Symfony\Component\HttpFoundation\Response** (4 connections)
 - **SecurityHeaders** (3 connections) — `app/Http/Middleware/SecurityHeaders.php`
 - **SetLocale** (3 connections) — `app/Http/Middleware/SetLocale.php`
-- **Illuminate\Support\Facades\App** (3 connections)
 
 ## Relationships
 
 - [App Service Provider and Rate Limit](App_Service_Provider_and_Rate_Limit.md) (4 shared connections)
+- [Demo Preflight and Security Settings](Demo_Preflight_and_Security_Settings.md) (2 shared connections)
 - [Laravel Bootstrap](Laravel_Bootstrap.md) (2 shared connections)
-- [Demo Preflight Command](Demo_Preflight_Command.md) (1 shared connections)
-- [Security and Sharing Settings](Security_and_Sharing_Settings.md) (1 shared connections)
-- [Session Log and Its Tests](Session_Log_and_Its_Tests.md) (1 shared connections)
-- [Middleware Tests](Middleware_Tests.md) (1 shared connections)
+- [Module Render Closures](Module_Render_Closures.md) (1 shared connections)
 
 ## Source Files
 
@@ -30,7 +27,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 23 (100%)
+- EXTRACTED: 21 (100%)
 - INFERRED: 0 (0%)
 - AMBIGUOUS: 0 (0%)
 

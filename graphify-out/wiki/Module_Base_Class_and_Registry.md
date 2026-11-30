@@ -1,10 +1,10 @@
-# Session Log and Its Tests
+# Module Base Class and Registry
 
-> 68 nodes · cohesion 0.08
+> 71 nodes · cohesion 0.07
 
 ## Key Concepts
 
-- **SessionLog** (47 connections) — `app/Support/SessionLog.php`
+- **SessionLog** (46 connections) — `app/Support/SessionLog.php`
 - **SessionLogTest.php** (29 connections) — `tests/Unit/SessionLogTest.php`
 - **Module.php** (19 connections) — `app/Livewire/Modules/Module.php`
 - **.startTask()** (14 connections) — `app/Support/SessionLog.php`
@@ -29,18 +29,21 @@
 - **.hasStarted()** (5 connections) — `app/Support/SessionLog.php`
 - **.setOutcome()** (5 connections) — `app/Support/SessionLog.php`
 - **{closure#12}()** (5 connections) — `tests/Unit/SessionLogTest.php`
-- *... and 43 more nodes in this community*
+- *... and 46 more nodes in this community*
 
 ## Relationships
 
 - [Module Base and Caseworker Flow](Module_Base_and_Caseworker_Flow.md) (18 shared connections)
-- [Results Text and Start Page](Results_Text_and_Start_Page.md) (12 shared connections)
-- [Results Feature Tests](Results_Feature_Tests.md) (4 shared connections)
+- [Module Render Closures](Module_Render_Closures.md) (5 shared connections)
+- [Results Component](Results_Component.md) (3 shared connections)
 - [Results Download Controller](Results_Download_Controller.md) (3 shared connections)
-- [Session Log Wait Timing](Session_Log_Wait_Timing.md) (3 shared connections)
-- [Security Headers and Locale Middleware](Security_Headers_and_Locale_Middleware.md) (1 shared connections)
-- [Security and Sharing Settings](Security_and_Sharing_Settings.md) (1 shared connections)
-- [Project Docs and Module Contract](Project_Docs_and_Module_Contract.md) (1 shared connections)
+- [Session Log](Session_Log.md) (3 shared connections)
+- [Start Page Component](Start_Page_Component.md) (2 shared connections)
+- [Coming Soon Component](Coming_Soon_Component.md) (1 shared connections)
+- [Demo Preflight and Security Settings](Demo_Preflight_and_Security_Settings.md) (1 shared connections)
+- [Module 1 Caseworker (H1) and Shared Files](Module_1_Caseworker_H1_and_Shared_Files.md) (1 shared connections)
+- [Contributing Guide and Hypotheses](Contributing_Guide_and_Hypotheses.md) (1 shared connections)
+- [Results Text Builder](Results_Text_Builder.md) (1 shared connections)
 
 ## Source Files
 
@@ -52,7 +55,7 @@
 
 ## Audit Trail
 
-- EXTRACTED: 152 (68%)
+- EXTRACTED: 153 (68%)
 - INFERRED: 72 (32%)
 - AMBIGUOUS: 0 (0%)
 

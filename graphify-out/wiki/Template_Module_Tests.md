@@ -15,8 +15,9 @@
 
 ## Relationships
 
-- [Results Text and Start Page](Results_Text_and_Start_Page.md) (2 shared connections)
 - [Module Base and Caseworker Flow](Module_Base_and_Caseworker_Flow.md) (1 shared connections)
+- [Results Component](Results_Component.md) (1 shared connections)
+- [Organisation Side Tests](Organisation_Side_Tests.md) (1 shared connections)
 
 ## Source Files
 

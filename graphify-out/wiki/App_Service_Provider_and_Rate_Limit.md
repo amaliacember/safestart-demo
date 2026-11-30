@@ -20,10 +20,11 @@
 ## Relationships
 
 - [Security Headers and Locale Middleware](Security_Headers_and_Locale_Middleware.md) (4 shared connections)
-- [Results Text and Start Page](Results_Text_and_Start_Page.md) (2 shared connections)
 - [Results Download Controller](Results_Download_Controller.md) (2 shared connections)
 - [Laravel Bootstrap](Laravel_Bootstrap.md) (2 shared connections)
 - [Middleware Tests](Middleware_Tests.md) (2 shared connections)
+- [Organisation Side Tests](Organisation_Side_Tests.md) (1 shared connections)
+- [Start Page Component](Start_Page_Component.md) (1 shared connections)
 
 ## Source Files
 

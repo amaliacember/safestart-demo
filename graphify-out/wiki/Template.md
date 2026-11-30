@@ -1,6 +1,6 @@
 # Template
 
-> God node · 15 connections · `app/Livewire/Modules/Template.php`
+> God node · 14 connections · `app/Livewire/Modules/Template.php`
 
 **Community:** [Module Base and Caseworker Flow](Module_Base_and_Caseworker_Flow.md)
 
@@ -10,7 +10,6 @@
 - Template.php `EXTRACTED`
 
 ### imports
-- ResultsTest.php `EXTRACTED`
 - TemplateTest.php `EXTRACTED`
 
 ### inherits
